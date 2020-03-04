@@ -27,7 +27,7 @@ Parameter does not matter.
 # Config file sytax
 ```
 <logger>
-	<type>Logger full name namespace, name</type>
+	<type>Logger full name (with namespace), name</type>
 	<parmeter>Logger parameter</parmeter>
 	<filter>Filter</filter>
 </logger>
