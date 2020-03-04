@@ -36,10 +36,9 @@ await server.Item1;
 **_Clients:_**
 1. Write your configuration file (for client)
 2. Run your clients
-### Client side
 
 ## Config file syntax
-
+### Client side
 ```
 <legion>
     <client>
