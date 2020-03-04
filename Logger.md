@@ -1,6 +1,6 @@
 # LOGGING
 Default logger config file is config.cfg. You can change it by setting LoggerManager.Config.ConfigFilePath **before** first use of LoggerManager class. You can specify logger by config file using LoggerManager.Default property.
-#Available loggers
+# Available loggers
 ## Console logger (Logging.ConsoleLogger)
 Logs file to standard output. <br/>
 Parameter specify messages color. Parameter format:
