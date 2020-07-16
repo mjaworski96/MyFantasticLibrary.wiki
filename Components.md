@@ -20,11 +20,13 @@ If you want use component you must:
 ## Config file syntax
 ```
 <components>
-   <type>Full intarface or abstract class name (namespace + class name), Assembly Name</type>
-   <name>Implemented component name</name>
-   <directory>Path to directory where implemented components are placed</directory>
-   <version>Version of implemented component</version>
-   <publisher>Publisher of implemented  component</publisher>
+   <firstComponent>
+      <type>Full intarface or abstract class name (namespace + class name), Assembly Name</type>
+      <name>Implemented component name</name>
+      <directory>Path to directory where implemented components are placed</directory>
+      <version>Version of implemented component</version>
+      <publisher>Publisher of implemented  component</publisher>
+   </firstComponent>
 </components>
 ```
 Config file must contains custom root (see [Configuration](Configuration)). <br/>
