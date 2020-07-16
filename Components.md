@@ -21,10 +21,10 @@ If you want use component you must:
 ```
 <components>
    <type>Full intarface or abstract class name (namespace + class name), Assembly Name</type>
-   <name>Component implementation name</name>
+   <name>Implemented component name</name>
    <directory>Path to directory where implemented components are placed</directory>
-   <version>Version of component implementation</version>
-   <publisher>Publisher of component implementation</publisher>
+   <version>Version of implemented component</version>
+   <publisher>Publisher of implemented  component</publisher>
 </components>
 ```
 Config file must contains custom root (see [Configuration](Configuration)). <br/>
